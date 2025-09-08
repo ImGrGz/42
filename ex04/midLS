@@ -1,1 +1,0 @@
-ls --ignore=".*" -t -p | paste -sd ',' - | sed 's/,/, /g'
